@@ -28,6 +28,3 @@ git clone https://github.com/ruchithakakarla336/TodoListAPI
 cd TodoListAPI
 dotnet run
 
-## 📬 Contact
-- 📧 ruchitha4133@gmail.com
-- 🔗 linkedin.com/in/ruchitha-k-05a59634b
